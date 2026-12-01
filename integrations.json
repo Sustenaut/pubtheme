@@ -1,18 +1,17 @@
 {
+  "version": 2,
   "uses": [
     {
       "plugin": "github.app-token",
       "paths": [
-        ".github/workflows/main.yml",
-        ".github/workflows/pr.yml"
+        ".github/workflows/ci.yml"
       ],
       "mode": "required"
     },
     {
       "plugin": "sonarcloud.scan",
       "paths": [
-        ".github/workflows/main.yml",
-        ".github/workflows/pr.yml",
+        ".github/workflows/ci.yml",
         "sonar-project.properties"
       ],
       "mode": "required"

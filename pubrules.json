@@ -4,6 +4,9 @@
     "with": {
       "setup": "make venv node",
       "test": "make functional"
+    },
+    "release": {
+      "pubrel": "0.9.1"
     }
   },
   "protect": {

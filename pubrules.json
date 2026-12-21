@@ -6,7 +6,7 @@
       "test": "make functional"
     },
     "release": {
-      "pubrel": "0.10.0"
+      "pubrel": "0.10.2"
     }
   },
   "protect": {

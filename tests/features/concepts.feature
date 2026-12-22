@@ -77,6 +77,9 @@ Feature: Classes and concepts get pages at their PDC codes, and the classificati
       | verified | signed by its author      | the signature verifies: it counts       |
       | missing  | unsigned                  | counts for nothing until its author signs it |
       | invalid  | signature does not verify | it does not verify: it counts for nothing |
+      | legacy     | legacy signature, not yet attested | with a legacy Ed25519 key, not yet attested: it counts until 2027-03-31 |
+      | unattested | legacy signature, unattested       | that no attestation the reader trusts covers: it counts for nothing until one does |
+      | revoked    | signature: revoked                 | Its signature status is "revoked", which this theme does not know |
 
   Scenario: An extract's page names its concept and links its suggestion for review
     When I run "pubtheme build --bundles=bundles --out=site --theme=sustenaut"

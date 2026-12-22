@@ -102,12 +102,18 @@
 {% macro signed(status) -%}
 {%- if status == "verified" %}{{ tag("signed by its author", "success") }}
 {%- elif status == "invalid" %}{{ tag("signature does not verify", "danger") }}
-{%- elif status == "missing" %}{{ tag("unsigned") }}{% endif -%}
+{%- elif status == "missing" %}{{ tag("unsigned") }}
+{%- elif status == "legacy" %}{{ tag("legacy signature, not yet attested", "warning") }}
+{%- elif status == "unattested" %}{{ tag("legacy signature, unattested", "warning") }}
+{%- elif status and status != "not-applicable" %}{{ tag("signature: " + status) }}{% endif -%}
 {%- endmacro %}
 
 {% macro signedtext(status) -%}
 {%- if status == "verified" %}Signed by its author, and the signature verifies: it counts.
 {%- elif status == "invalid" %}A signature by its author is held, and it does not verify: it counts for nothing.
 {%- elif status == "missing" %}None by its author: an unsigned object counts for nothing until its author signs it.
-{%- else %}Not applicable: signatures and keys are not themselves signed.{% endif -%}
+{%- elif status == "legacy" %}Signed by its author with a legacy Ed25519 key, not yet attested: it counts until 2027-03-31, and after that only once a key the reader trusts attests it.
+{%- elif status == "unattested" %}Signed by its author with a legacy Ed25519 key that no attestation the reader trusts covers: it counts for nothing until one does.
+{%- elif status == "not-applicable" or not status %}Not applicable: signatures and keys are not themselves signed.
+{%- else %}Its signature status is "{{ status }}", which this theme does not know.{% endif -%}
 {%- endmacro %}

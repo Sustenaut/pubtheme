@@ -1,0 +1,4 @@
+{
+  "category": "security",
+  "change": "Eleventy moves from 3.1.7 to 3.2.0, which reads HTML with a domutils past GHSA-42h4-gpjh-8xhf, GHSA-f3vc-4w2g-4762, GHSA-5pwf-qwq7-cwxj, GHSA-pvqx-4ghw-x6gp and GHSA-67qx-9g9r-35qr (deeply nested documents could exhaust CPU or the call stack)."
+}

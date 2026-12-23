@@ -15,5 +15,11 @@
     "package-lock.json"
   ],
   "install": "npm install github:Sustenaut/pubtheme#{tag}",
-  "key": "pub:sha2-256:godumr4jpgxn5k6z3qk6x4jfgln5dkljybrq7gg5pictfpxszhxa"
+  "key": "pub:sha2-256:godumr4jpgxn5k6z3qk6x4jfgln5dkljybrq7gg5pictfpxszhxa",
+  "keys": {
+    "schryer": [
+      "pub:sha2-256:godumr4jpgxn5k6z3qk6x4jfgln5dkljybrq7gg5pictfpxszhxa",
+      "pub:sha2-384:nc2xlwfslxcjv4yepbg7nw4qukiidspmvdwzz62ngxhvyxx7jhzke6pdalg66v6vhgc6o5u5tpqtu"
+    ]
+  }
 }

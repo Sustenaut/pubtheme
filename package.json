@@ -15,7 +15,7 @@
     "build": "bin/pubtheme build"
   },
   "dependencies": {
-    "@11ty/eleventy": "3.1.7",
+    "@11ty/eleventy": "3.2.0",
     "@sustenaut/theme": "github:Sustenaut/theme#v0.1.0",
     "@tailwindcss/cli": "4.3.3",
     "esbuild": "0.28.2",

@@ -3,11 +3,11 @@
   "corpus": {
     "domain": "pub:sha2-256:nz2t5x4nmxky3vx6s5hhxlyih43fra6qmtkpc5jqaxzjqp677mha",
     "generation": {
-      "cid": "pub:sha2-256:zxhdmxqv5tamadiovhdhsrkltpddq2o6ttmdqbjadmisunmed7ia",
-      "index": 2
+      "cid": "pub:sha2-256:ut3rcsjdbhuhwwblvs2jrmpsbclp2qxs5lqyowalbk4zs2zvm5zq",
+      "index": 3
     },
     "imports": {},
-    "key": "pub:sha2-256:godumr4jpgxn5k6z3qk6x4jfgln5dkljybrq7gg5pictfpxszhxa",
+    "key": "pub:sha2-384:nc2xlwfslxcjv4yepbg7nw4qukiidspmvdwzz62ngxhvyxx7jhzke6pdalg66v6vhgc6o5u5tpqtu",
     "parents": [
       {
         "alias": "base",
@@ -18,8 +18,9 @@
     ]
   },
   "publets": [
-    {"slug": "pkg.pubtheme", "kind": "doc", "tag": "PKG-PUBTHM-10-2026", "source": "publets/pkg.pubtheme", "cid": "pub:sha2-384:kcloyq4hcolfypjjyqzepaztlrvvynb4hxlpkxoo7gashcyv4ywnf53mkags5uih755j36yhn63fu", "genesis": "pub:sha2-256:d4qx2oqt3uvzmhl2x7zpy67fadhfhv546yvnzhzlrepsogsyyt2q", "deps": ["pkg.pubtheme#identity", "pkg.pubtheme#release"]},
-    {"slug": "pkg.pubtheme#identity", "kind": "claim", "source": "publets/pkg.pubtheme", "cid": "pub:sha2-384:hmcdum33jvjrrbg7phcpasoetyge6ngtlmjh22em324drtqpwyb3uiah52ftr2j45eln4ippyiro4", "genesis": "pub:sha2-256:5v557ckszpcbsyvrr43mfuw4sh3gapiausjkj2ji2vndbw73uxfa", "deps": []},
-    {"slug": "pkg.pubtheme#release", "kind": "claim", "source": "publets/pkg.pubtheme", "cid": "pub:sha2-384:dzyuep7hseiappkvsdpyzazdiqk2owb72yndjlxm3skbfilg3t52yjqwvb42zhgyuybvz7mred5gu", "genesis": "pub:sha2-256:6p5mjz5pm63f3dppk7kd6i2t5axfysnmfdssajhfyeh5d7mdtdea", "deps": ["pkg.pubtheme#identity"]}
+    {"slug": "pkg.pubtheme", "kind": "doc", "tag": "PKG-PUBTHM-10-2026", "source": "publets/pkg.pubtheme", "cid": "pub:sha2-384:nl3emmx3g34qvriws2pity4pfeb4pghhdjta5rfx4gaqpcbpd33qf2mx4mydm5gnugwekvkghvulq", "genesis": "pub:sha2-256:d4qx2oqt3uvzmhl2x7zpy67fadhfhv546yvnzhzlrepsogsyyt2q", "deps": ["pkg.pubtheme#identity", "pkg.pubtheme#release", "pkg.pubtheme#security"]},
+    {"slug": "pkg.pubtheme#identity", "kind": "claim", "source": "publets/pkg.pubtheme", "cid": "pub:sha2-384:nezgliobp57lcgf4mwh5pgydb4u22iorf4pqb6q3nnscwmbepinjipelwihrtkrjnp5d56huj6q5c", "genesis": "pub:sha2-256:5v557ckszpcbsyvrr43mfuw4sh3gapiausjkj2ji2vndbw73uxfa", "deps": []},
+    {"slug": "pkg.pubtheme#release", "kind": "claim", "source": "publets/pkg.pubtheme", "cid": "pub:sha2-384:72phduo4fqlmx2kkbdp6yoyrvrwvo3pegvgus3rtteemhnd6msbbr5qyxvvr72l4fm5r762vs2t7g", "genesis": "pub:sha2-256:6p5mjz5pm63f3dppk7kd6i2t5axfysnmfdssajhfyeh5d7mdtdea", "deps": ["pkg.pubtheme#identity"]},
+    {"slug": "pkg.pubtheme#security", "kind": "claim", "source": "publets/pkg.pubtheme", "cid": "pub:sha2-384:omzzzo7orlyim5c3j5t4g3sdughv7indexcoljr6h7cz5w7moixv7bhlujastxv5vdtbkv3ulyfxy", "genesis": "pub:sha2-384:omzzzo7orlyim5c3j5t4g3sdughv7indexcoljr6h7cz5w7moixv7bhlujastxv5vdtbkv3ulyfxy", "deps": ["pkg.pubtheme#identity"]}
   ]
 }
